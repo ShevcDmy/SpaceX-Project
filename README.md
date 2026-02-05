@@ -2,146 +2,90 @@
 📌 Project Overview
 
 This project builds an end-to-end Machine Learning pipeline to predict whether the first stage of a SpaceX Falcon 9 rocket lands successfully after launch.
+The project is a reworked and expanded version of a Data Science project originally completed during a Coursera specialization, enhanced with additional feature engineering, model comparison, and performance evaluation.
 
-The project was originally completed as part of a Coursera Data Science specialization and later reworked and expanded with additional feature engineering, model comparison, and performance analysis.
+🔗 Live Project
 
-Predicting landing success is important because reusable boosters significantly reduce launch costs, which is a key competitive advantage for SpaceX.
+👉 Main Kaggle Notebook (Full Implementation):
+https://www.kaggle.com/code/dmytroshevchuk108/spacex-project
+
+This Kaggle notebook contains:
+- Complete data pipeline
+- Visualizations
+- Model training
+- Evaluation results
+- Final conclusions
 
 🎯 Project Objectives
+- Collect and prepare SpaceX launch data
+- Perform Exploratory Data Analysis (EDA)
+- Engineer predictive features
+- Train multiple Machine Learning models
+- Compare model performance
 
-Collect and prepare SpaceX launch data
-
-Perform Exploratory Data Analysis (EDA)
-
-Engineer meaningful predictive features
-
-Train and compare multiple Machine Learning models
-
-Evaluate model performance using classification metrics and ROC curves
-
-📊 Dataset
-
-The dataset includes historical Falcon 9 launch records containing:
-
-Flight number
-
-Payload mass
-
-Orbit type
-
-Launch site
-
-Launch coordinates
-
-Landing outcome
-
-Data was collected from publicly available SpaceX launch datasets and processed for machine learning analysis.
+📊 Dataset Description
+- The dataset contains historical Falcon 9 launch records including:
+-  Flight number
+- Payload mass
+- Orbit type
+- Launch site
+- Launch coordinates
+- Booster landing success
+The data was cleaned and transformed to support supervised learning.
 
 🔍 Exploratory Data Analysis
-
-EDA revealed several important patterns:
-
-Landing success increases with launch experience
-
-Payload mass impacts landing probability
-
-Some orbit types are more difficult for booster recovery
-
-Launch site location influences success rate
-
-Visualizations were created using:
-
-Matplotlib
-
-Seaborn
+Key findings from EDA:
+✅ Landing success improves with launch experience
+✅ Payload mass influences landing probability
+✅ Orbit type impacts mission difficulty
+✅ Launch site location affects success rates
 
 🧪 Feature Engineering
-
-Additional predictive features were created, including:
-
-Payload mass categories
-
-Orbit difficulty scoring
-
-Distance from equator (absolute latitude)
-
-Years since first launch
-
-One-hot encoded categorical launch variables
+- Custom features were introduced to improve prediction quality:
+- Payload mass categories
+- Orbit difficulty scoring
+- Absolute latitude (distance from equator)
+- Years since first Falcon 9 launch
+- One-hot encoding of categorical variables
 
 🤖 Machine Learning Models
 
-The following supervised learning models were trained and compared:
+The following models were trained and compared:
+- Logistic Regression
+- Support Vector Machine (SVM)
+- Decision Tree
+- Random Forest
 
-Logistic Regression
-
-Support Vector Machine (SVM)
-
-Decision Tree
-
-Random Forest
-
+📈 Model Evaluation
 Models were evaluated using:
+- Accuracy
+- Precision
+- Recall
+- F1 Score
+- ROC Curve and AUC
 
-Accuracy
-
-Precision
-
-Recall
-
-F1-Score
-
-ROC Curve & AUC
-
-📈 Results
-Key Findings
-
-Landing success strongly correlates with historical launch experience
-
-Orbit type and payload mass significantly affect landing probability
-
-Ensemble methods like Random Forest showed strong predictive performance
-
-Logistic Regression provided interpretable baseline results
+Key Insights:
+- Launch experience is the strongest predictor of landing success
+- Orbit type and payload mass significantly influence outcomes
+- Random Forest delivered strong predictive performance
+- Logistic Regression provided interpretable baseline results
 
 🛠️ Technologies Used
-
-Python
-
-Pandas
-
-NumPy
-
-Matplotlib
-
-Seaborn
-
-Scikit-learn
-
-Jupyter Notebook / Kaggle
-
-📂 Project Structure
-spacex-landing-prediction/
-│
-├── spacex-project.ipynb
-├── README.md
-└── data/
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Kaggle Notebooks
 
 🚀 Future Improvements
-
-Possible next steps:
-
-Include weather and environmental launch data
-
-Implement time-series aware validation
-
-Apply advanced ensemble or boosting algorithms
-
-Perform hyperparameter optimization
-
-Deploy prediction model as a web application
+- Include weather and environmental launch data
+- Apply time-series aware validation
+- Explore gradient boosting models
+- Deploy model as an interactive application
 
 👨‍💻 Author
 
 Dmytro Shevchuk
-Laboratory/Test Engineer transitioning into Data Science and R&D roles.
+Laboratory/Test Engineer transitioning toward Data Science and R&D roles with interests in Machine Learning and Aerospace applications.
